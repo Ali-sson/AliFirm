@@ -2,7 +2,7 @@ import React from 'react'
 import Hero from '../components/Hero'
 import CardHome from '../components/CardHome'
 import Footer from '../components/Footer'
-import { Leaf, Tractor, ShoppingCart, Users, icons, UserCircle  } from "lucide-react";
+import { Leaf, Tractor, ShoppingCart, Users, UserCircle  } from "lucide-react";
 import Image from '../assets/hero-farm.jpg'
 
 function Home() {
